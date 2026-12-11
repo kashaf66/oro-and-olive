@@ -1,0 +1,156 @@
+.menu-section {
+  background: #171714;
+  padding: 100px 10%;
+  text-align: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+.menu-heading > p:first-child {
+  color: #d4af70;
+  letter-spacing: 5px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.menu-heading h2 {
+  color: #f5f0e6;
+  font-family: Georgia, serif;
+  font-size: 45px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.menu-heading h2 span {
+  color: #d4af70;
+}
+
+.menu-heading > p:last-child {
+  color: #aaa49a;
+  margin-bottom: 50px;
+  font-size: 15px;
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+.menu-card {
+  min-width: 0;
+  background: #11110f;
+  border: 1px solid #383328;
+  overflow: hidden;
+}
+
+.menu-card img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.menu-card-content {
+  padding: 25px;
+}
+
+.menu-card-content h3 {
+  color: #f5f0e6;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.menu-card-content p {
+  color: #aaa49a;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+}
+
+.menu-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.menu-card-bottom span {
+  color: #d4af70;
+  font-size: 20px;
+}
+
+.menu-card-bottom button {
+  background: transparent;
+  border: 1px solid #d4af70;
+  color: #d4af70;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.menu-card-bottom button:hover {
+  background: #d4af70;
+  color: #11110f;
+}
+
+.full-menu-btn {
+  margin-top: 50px;
+  padding: 15px 35px;
+  background: #d4af70;
+  color: #11110f;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .menu-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-section {
+    padding: 65px 6%;
+  }
+
+  .menu-heading h2 {
+    font-size: 32px;
+  }
+
+  .menu-container {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-card img {
+    height: 230px;
+  }
+}
+
+.menu-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Move card upward */
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(212, 175, 112, 0.15);
+  border-color: #d4af70;
+}
+
+/* Smooth image zoom */
+.menu-card img {
+  transition: transform 0.5s ease;
+}
+
+/* Zoom image on hover */
+.menu-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Smooth button animation */
+.menu-card-bottom button {
+  transition: all 0.3s ease;
+}
